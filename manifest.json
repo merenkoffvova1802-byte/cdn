@@ -1,8 +1,14 @@
 {
   "pult": {
-    "ver": 17,
-    "url": "/fw/pult_17.bin",
-    "sha256": "5388d760f53dbe739ee148c20e3640cd658faa77fc51e159d84ae45c777898f3",
-    "size": 2521632
+    "ver": 2,
+    "url": "/fw/pult_2.bin",
+    "sha256": "0892b0774551f2e57e66dc68497adfd8d153817131949211f36af24bd9a7afbe",
+    "size": 2524784
+  },
+  "receiver": {
+    "ver": 2,
+    "url": "/fw/receiver_2.bin",
+    "sha256": "3a2636bb37105432a593f8e9952e88473cbdf4eb7a2134ffd9a32497e07fd52a",
+    "size": 1067536
   }
 }
